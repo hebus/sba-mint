@@ -1,0 +1,1 @@
+import{h as We}from"./main-HSP4LHV7.js";import{T as D}from"./chunk-BrL-1oot.js";function f(e){let t=D(We).isTouch;return{enter:i=>{t()||e().set(i)},leave:()=>{t()||e().set(void 0)},activate:i=>{t()&&e().set(i)}}}export{f as t};
